@@ -1,6 +1,6 @@
 [app]
 name = "bluesky"
-version = "1.2.0"
+version = "1.3.0"
 release_tag_format = "semver"
 description = "Self-hosted Bluesky: an AT Protocol PDS plus the official web client, on one domain"
 authors = ["Andrew Laack <andrew@laack.co>"]
