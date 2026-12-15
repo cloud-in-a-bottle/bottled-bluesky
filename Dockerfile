@@ -18,8 +18,8 @@
 # ---------------------------------------------------------------------------
 FROM ghcr.io/pnpm/pnpm:11.29.0@sha256:e8ac4859e062e6a9d2723f3d59d7da6bda03907e9c35227458cba187ec7290fe AS web-build
 
-# social-app release 1.137.0 (checked out by commit).
-ARG SOCIAL_APP_REF=96262a98f6eb751f50a25625ef4d2a8ac5ede626
+# social-app release 1.139.0 (checked out by commit).
+ARG SOCIAL_APP_REF=971333c9d0f504a030888b9800055de31e2edcd4
 ENV CI=1
 ENV DEBIAN_FRONTEND=noninteractive
 # Keep the image's pnpm: social-app pins 11.13.1, which can hang after install.
