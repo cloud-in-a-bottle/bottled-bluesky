@@ -3,7 +3,7 @@
 # Bluesky web client (bskyweb) behind a single auth-proxy on one domain.
 #
 # Pinned upstream versions (bump deliberately):
-#   PDS image:    ghcr.io/bluesky-social/pds:0.4.5051@sha256:... (official prebuilt
+#   PDS image:    ghcr.io/bluesky-social/pds:0.4.600@sha256:... (official prebuilt
 #                 runtime base; tag plus multi-arch index digest, bump both)
 #   web client:   bluesky-social/social-app   @ SOCIAL_APP_REF
 #
