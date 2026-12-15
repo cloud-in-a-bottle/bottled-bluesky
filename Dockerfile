@@ -16,7 +16,7 @@
 # ---------------------------------------------------------------------------
 # Stage 1: build the social-app web bundle (patched to default to our own host).
 # ---------------------------------------------------------------------------
-FROM ghcr.io/pnpm/pnpm:11.27.1@sha256:cc8a0551f7df20e46d6b089baf8f5f444fbd36de84ca72fd499171e474d8ec47 AS web-build
+FROM ghcr.io/pnpm/pnpm:11.29.0@sha256:e8ac4859e062e6a9d2723f3d59d7da6bda03907e9c35227458cba187ec7290fe AS web-build
 
 # social-app release 1.137.0 (checked out by commit).
 ARG SOCIAL_APP_REF=96262a98f6eb751f50a25625ef4d2a8ac5ede626
