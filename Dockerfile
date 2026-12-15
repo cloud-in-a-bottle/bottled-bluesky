@@ -3,7 +3,7 @@
 # Bluesky web client (bskyweb) behind a single auth-proxy on one domain.
 #
 # Pinned upstream versions (bump deliberately):
-#   PDS image:    ghcr.io/bluesky-social/pds:0.4.5051@sha256:... (official prebuilt
+#   PDS image:    ghcr.io/bluesky-social/pds:0.4.600@sha256:... (official prebuilt
 #                 runtime base; tag plus multi-arch index digest, bump both)
 #   web client:   bluesky-social/social-app   @ SOCIAL_APP_REF
 #
@@ -80,7 +80,7 @@ RUN cd bskyweb/ && go build -v -trimpath -tags timetzdata \
 # in /app + goat) and layer in the bskyweb binary, Python for the auth-proxy,
 # and our control scripts.
 # ---------------------------------------------------------------------------
-FROM ghcr.io/bluesky-social/pds:0.4.5051@sha256:8e58b79746da8a0e85698aa7ba9b53e508b94db2021d963653b6d1bfc14889c6
+FROM ghcr.io/bluesky-social/pds:0.4.600@sha256:56a265473c54e76aa69902f73a6ec6eb44d90b49a40526a725bcf69ec3e22f93
 
 # The official PDS image is Alpine-based. Add python + openssl + curl + bash
 # for our supervisor / auth-proxy / bootstrap (busybox already provides xxd).
